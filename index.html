@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Siti Kaila Nazarini</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bright: {
+                            bg: '#F8FAFC',        // Abu-abu sangat terang yang bersih
+                            card: '#FFFFFF',      // Kartu putih bersih
+                            primary: '#6D28D9',   // Ungu cerah ceria
+                            accent: '#0EA5E9',    // Biru langit cerah
+                            pinky: '#EC4899',     // Pink vibrant
+                            text: '#1E293B',      // Teks gelap agar mudah dibaca
+                            muted: '#64748B'      // Teks pendukung soft
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bright-bg text-bright-text font-sans antialiased selection:bg-bright-pinky/20">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-extrabold tracking-wider text-bright-primary">SKN<span class="text-bright-pinky">.</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 text-sm font-semibold">
+                        <a href="#hero" class="text-bright-muted hover:text-bright-primary transition-colors">Beranda</a>
+                        <a href="#about" class="text-bright-muted hover:text-bright-primary transition-colors">Tentang</a>
+                        <a href="#experience" class="text-bright-muted hover:text-bright-primary transition-colors">Pengalaman</a>
+                        <a href="#organization" class="text-bright-muted hover:text-bright-primary transition-colors">Organisasi</a>
+                        <a href="#projects" class="text-bright-muted hover:text-bright-primary transition-colors">Proyek</a>
+                        <a href="#skills" class="text-bright-muted hover:text-bright-primary transition-colors">Keahlian</a>
+                        <a href="#contact" class="bg-gradient-to-r from-bright-primary to-bright-pinky text-white px-4 py-2 rounded-lg hover:opacity-90 transition-all shadow-md shadow-bright-primary/20">Kontak</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="pt-36 pb-24 md:pt-44 md:pb-32 relative overflow-hidden bg-gradient-to-tr from-violet-50 via-sky-50 to-pink-50">
+        <!-- Dekorasi Bulatan Gradasi Cerah -->
+        <div class="absolute top-10 left-10 w-72 h-72 bg-bright-pinky/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 right-10 w-80 h-80 bg-bright-accent/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-bright-primary bg-white px-4 py-1.5 rounded-full border border-purple-200 shadow-sm inline-block">Information Technology Graduate</span>
+            <h1 class="mt-5 text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-bright-primary via-bright-pinky to-bright-accent">
+                Siti Kaila Nazarini
+            </h1>
+            <p class="mt-6 text-base sm:text-lg text-bright-muted max-w-2xl mx-auto leading-relaxed font-medium">
+                "Fresh Graduate Teknik Informatika dengan Pengalaman dalam Pengelolaan Data, Dokumentasi Sistem, dan Website Management"
+            </p>
+            <div class="mt-10 flex flex-wrap justify-center gap-4">
+                <!-- LINK DIRECT LIHAT CV -->
+                <a href="https://drive.google.com/file/d/1mgJ8ALM09KEzWiqn_1vWJPkg2cNncgzq/view?usp=sharing" target="_blank" class="px-6 py-3 bg-gradient-to-r from-bright-pinky to-bright-primary text-white font-bold rounded-xl shadow-lg shadow-bright-pinky/30 hover:scale-105 transition-all duration-200">
+                    <i class="fas fa-file-alt mr-2"></i> Lihat CV Saya
+                </a>
+                <a href="#projects" class="px-6 py-3 bg-white text-bright-accent font-bold rounded-xl border border-sky-200 shadow-sm hover:bg-sky-50 transition-all duration-200">
+                    Lihat Proyek <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                </a>
+
+                <div class="w-full flex justify-center mt-2">
+                    <a href="Portfolio Siti Kaila Nazarini.pdf" target="_blank" class="px-6 py-3 bg-white text-bright-pinky font-bold rounded-xl border-2 border-bright-pinky hover:bg-bright-pinky hover:text-white transition-all duration-300 flex items-center shadow-sm hover:shadow-md text-sm">
+                        <i class="fas fa-file-pdf mr-2"></i> Portofolio PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Tentang Saya</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+            <div class="max-w-none text-center">
+                <p class="text-base sm:text-lg text-bright-muted leading-relaxed">
+                    Saya adalah lulusan Sarjana Teknik Informatika dari <strong class="text-bright-primary">Institut Teknologi Perusahaan Listrik Negara (IPK 3,77/4,00)</strong>. Memiliki pengalaman kuat dalam administrasi, dokumentasi, pengelolaan data, serta koordinasi proyek teknologi. Saya memiliki rekam jejak dalam mendukung proses testing, manajemen konten website, serta aktif memimpin dalam organisasi kemahasiswaan.
+                </p>
+            </div>
+            <!-- Education Cards -->
+            <div class="mt-12 grid gap-6 sm:grid-cols-2">
+                <!-- Card ITPLN -->
+                <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1.5 h-full bg-bright-accent"></div>
+                    
+                    <!-- Flex Container untuk memisahkan Teks dan Logo -->
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="text-xs font-bold text-bright-accent">2022 - 2026</span>
+                            <h3 class="text-lg font-bold text-bright-text mt-1">Institut Teknologi PLN</h3>
+                            <p class="text-sm text-bright-muted font-medium">S1 Teknik Informatika (IPK 3.77)</p>
+                        </div>
+                        <!-- Logo ITPLN (Ganti 'logo-itpln.png' dengan file logomu) -->
+                        <img src="logo pln.jpg" alt="Logo ITPLN" class="w-12 h-12 object-contain flex-shrink-0" onerror="this.src='lopo pln.jpg'">
+                    </div>
+                    
+                    <p class="text-xs text-bright-muted mt-5 italic bg-white p-3 rounded-lg border border-slate-200/60 shadow-inner">
+                        <strong>Skripsi:</strong> Klasifikasi Citra X-Ray Dada Normal dan Pneumonia Menggunakan CNN DenseNet-121 Dengan Penerapan Explainable Artificial Intelligence (Grad-CAM)
+                    </p>
+                </div>
+
+                <!-- Card SMAS Muhammadiyah 2 -->
+                <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-0 left-0 w-1.5 h-full bg-bright-pinky"></div>
+                    
+                    <!-- Flex Container untuk memisahkan Teks dan Logo -->
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="text-xs font-bold text-bright-pinky">2019 - 2022</span>
+                            <h3 class="text-lg font-bold text-bright-text mt-1">SMAS Muhammadiyah 2 Tangerang</h3>
+                            <p class="text-sm text-bright-muted font-medium">Ilmu Pengetahuan Sosial (IPS)</p>
+                        </div>
+                        <!-- Logo Sekolah (Ganti 'logo-muhammadiyah.png' dengan file logomu) -->
+                        <img src="smas md.jpeg" alt="Logo Sekolah" class="w-12 h-12 object-contain flex-shrink-0" onerror="this.src='amas md.jpeg'">
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-200">
+                        <span class="text-sm text-bright-muted">Nilai Akhir: <strong class="text-bright-pinky font-bold">87,00</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION (WITH PHOTOS) -->
+    <section id="experience" class="py-16 bg-bright-bg">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Pengalaman Kerja & Dokumentasi</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+            
+            <div class="space-y-12 max-w-4xl mx-auto">
+                <!-- Exp 1 -->
+                <div class="bg-white rounded-xl border border-slate-100 overflow-hidden shadow-md flex flex-col md:flex-row hover:shadow-lg transition-shadow">
+                    <div class="md:w-64 h-48 md:h-auto bg-slate-100 flex-shrink-0">
+                    <img src="magang mes.png" alt="Magang PT Multi Elektrikal Solusindo" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=500&q=80'">
+                </div>
+                    <div class="p-6 flex-1">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                            <h3 class="text-lg font-bold text-bright-text">Staff Magang - Web Development & Data</h3>
+                            <span class="text-xs font-bold px-2.5 py-1 bg-purple-50 text-bright-primary rounded-md border border-purple-100">Sep - Des 2025</span>
+                        </div>
+                        <p class="text-sm font-bold text-bright-pinky mb-3">PT Multi Elektrikal Solusindo</p>
+                        <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                            Mengoptimalkan website perusahaan dengan WordPress/Elementor dan front-end web, menerapkan lazy loading, serta mengelola konten, data proyek, dan pelaporan administrasi menggunakan Excel dan Google Sheets.
+                        </p>
+                        <div class="mt-5">
+                            <a href="https://messindo.com/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-xs rounded-lg hover:opacity-90 transition-opacity shadow-sm shadow-bright-primary/20">
+                                <i class="fas fa-external-link-alt"></i> Lihat Hasil Proyek
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exp 2 -->
+                <div class="bg-white rounded-xl border border-slate-100 overflow-hidden shadow-md flex flex-col md:flex-row hover:shadow-lg transition-shadow">
+                <div class="md:w-64 h-48 md:h-auto bg-slate-100 flex-shrink-0">
+                    <img src="magang pln.png" alt="Magang Icon Plus" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=500&q=80'">
+                </div>
+                    <div class="p-6 flex-1">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                            <h3 class="text-lg font-bold text-bright-text">Staff Magang - Subdivisi Aplikasi Korporat 2</h3>
+                            <span class="text-xs font-bold px-2.5 py-1 bg-sky-50 text-bright-accent rounded-md border border-sky-100">Feb 2025</span>
+                        </div> 
+                        <p class="text-sm font-bold text-bright-primary mb-3">PLN Icon Plus</p>
+                        <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                            Mendukung pengujian, documentation, dan pengembangan aplikasi internal, termasuk penyusunan use case, perancangan UI/UX, serta koordinasi implementasi fitur untuk mendukung kebutuhan operasional perusahaan.
+                        </p>
+                        <div class="mt-5">
+                        <a href="https://drive.google.com/file/d/1iZ-CTDMYS0yWyRjEYfx96fBIKKBtKZfz/view?usp=drive_link" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-xs rounded-lg hover:opacity-90 transition-opacity shadow-sm shadow-bright-primary/20">
+                            <i class="fas fa-external-link-alt"></i> Lihat Hasil Proyek
+                        </a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANISASI SECTION (DIRECT TO INSTAGRAM) -->
+    <section id="organization" class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Pengalaman Organisasi</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+            
+            <div class="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
+                <!-- Organisasi 1 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-primary/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="himaka.jpeg" alt="Dokumentasi HMIF" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='himaka.jpeg'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-primary">
+                                Oktober 2024 - Agustus 2025
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Sekretaris 2</h3>
+                            <p class="text-xs font-bold text-bright-accent mb-3">Himpunan Mahasiswa Informatika ITPLN</p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Mengelola administrasi, dokumentasi, dan koordinasi informasi untuk mendukung pelaksanaan program kerja organisasi.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/DQCbLcriT3T/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Organisasi 2 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-accent/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="ldkm 25.JPG" alt="Dokumentasi Seminar" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='ldkm 25.JPG'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-pinky">
+                                Juli 2025
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Koordinator Acara</h3>
+                            <p class="text-xs font-bold text-bright-primary mb-3">LDKM HIMAKA 2025</p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Mengoordinasikan rangkaian acara, memimpin divisi acara, dan memastikan kegiatan berjalan sesuai timeline serta target pelaksanaan.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/DMegY16zwTW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi 
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Organisasi 3 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-primary/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="funtastic.png" alt="Dokumentasi HMIF" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='funtastic.png'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-primary">
+                                September 2024
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Staff Sponsorship</h3>
+                            <p class="text-xs font-bold text-bright-accent mb-3">Funtastic 2024</p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Menyusun proposal, menjalin komunikasi dengan sponsor, dan mendukung perolehan kerja sama untuk kebutuhan pendanaan acara.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/DA9z1LIS-wd/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Organisasi 4 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-primary/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="pengmas.png" alt="Dokumentasi HMIF" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='pengmas.png'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-primary">
+                                Agustus 2024
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Koordinator Acara</h3>
+                            <p class="text-xs font-bold text-bright-primary mb-3">Pengmas HIMAKA 2024</p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Merancang dan mengoordinasikan kegiatan pengabdian masyarakat serta memastikan program berjalan sesuai tujuan.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/C_XOxD0SvDa/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Organisasi 5 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-primary/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="ldkm 24.png" alt="Dokumentasi HMIF" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='ldkm 24.png'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-primary">
+                                Juli 2024
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Staff Mentor</h3>
+                            <p class="text-xs font-bold text-bright-accent mb-3">LDKM FTEN 2024</p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Membimbing peserta, memberikan arahan, dan mendukung kelancaran pelaksanaan kegiatan.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/C92Cz2vS8Hx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Organisasi 5 -->
+                <div class="bg-bright-bg rounded-xl border border-slate-100 shadow-md overflow-hidden flex flex-col justify-between group hover:border-bright-primary/30 transition-all">
+                    <div>
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="lkmm.png" alt="Dokumentasi HMIF" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300" onerror="this.src='lkmm.png'">
+                            <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm shadow-sm border border-slate-100 px-3 py-1 rounded-md text-[11px] font-bold text-bright-primary">
+                                Juli 2024
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-bold text-bright-text">Staff Acara</h3>
+                            <p class="text-xs font-bold text-bright-primary mb-3">LKMM Pra-Tingkat Dasar FTEN 2024 </p>
+                            <p class="text-xs sm:text-sm text-bright-muted leading-relaxed">
+                                Mendukung perencanaan, koordinasi, dan pelaksanaan kegiatan agar berjalan sesuai tujuan pelatihan.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- BUTTON DIRECT LINK INSTAGRAM -->
+                    <div class="p-6 pt-0">
+                        <a href="https://www.instagram.com/p/C7LzvKYx_Z2/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-400 text-white font-bold text-xs rounded-lg hover:opacity-90 shadow-sm transition-opacity">
+                            <i class="fab fa-instagram text-sm"></i> Lihat Dokumentasi
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-16 bg-bright-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Proyek Portofolio</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+                <!-- Proyek 1 -->
+                <div class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="h-44 overflow-hidden bg-slate-200 relative group cursor-pointer" onclick="openLightbox('food rescue.png', 'Food Rescue - Aplikasi Donasi Makanan')">
+                            <img src="food rescue.png" alt="Penyelamatan Makanan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <div class="absolute inset-0 bg-bright-primary/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                                <i class="fas fa-search-plus text-white text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <span class="text-[10px] font-bold text-bright-pinky uppercase tracking-wider block mb-1">Mei 2025</span>
+                            <h3 class="text-base font-bold text-bright-text mb-1">Food Rescue</h3>
+                            <p class="text-xs text-bright-muted leading-relaxed">
+                                Mengelola hosting web, mengembangkan loading page berbasis Figma pada proyek Technopreneurship.
+                            </p>
+                        </div> 
+                    </div>
+                    <div class="p-5 pt-0">
+                        <a href="https://sitikaila.github.io/FoodRescue" target="_blank" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-[11px] rounded-lg hover:opacity-90 transition-opacity shadow-sm">
+                            <i class="fas fa-external-link-alt text-[10px]"></i> Lihat Proyek
+                        </a>
+                    </div>
+                </div>
+                <!-- Proyek 2 -->
+                <div class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="h-44 overflow-hidden bg-slate-200 relative group cursor-pointer" onclick="openLightbox('setara serasa.png', 'Setara-Serasa - Aplikasi Kesetaraan Gender')">
+                            <img src="setara serasa.png" alt="Setara-Serasa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='setara serasa.png'">
+                            <div class="absolute inset-0 bg-bright-accent/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                                <i class="fas fa-search-plus text-white text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <span class="text-[10px] font-bold text-bright-accent uppercase tracking-wider block mb-1">Jan 2025</span>
+                            <h3 class="text-base font-bold text-bright-text mb-1">Setara-Serasa</h3>
+                            <p class="text-xs text-bright-muted leading-relaxed">
+                                Mengembangkan aplikasi Android berbasis Kotlin dan mempresentasikannya pada EXPO TECH.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <a href="https://www.figma.com/proto/zi0i1ZgLbbYIQ7SZ7dw62z/Setara-Serasa?node-id=1-564&p=f&t=Ai8h8cPTQDkaJfKE-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" target="_blank" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-[11px] rounded-lg hover:opacity-90 transition-opacity shadow-sm">
+                            <i class="fas fa-external-link-alt text-[10px]"></i> Lihat Proyek
+                        </a>
+                    </div>
+                </div>
+                <!-- Proyek 3 -->
+                <div class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="h-44 overflow-hidden bg-slate-200 relative group cursor-pointer" onclick="openLightbox('i-atend.png', 'i-Atend - Aplikasi Kehadiran Siswa')">
+                            <img src="i-atend.png" alt="i-Atend" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <div class="absolute inset-0 bg-bright-primary/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                                <i class="fas fa-search-plus text-white text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <span class="text-[10px] font-bold text-bright-pinky uppercase tracking-wider block mb-1">Jul 2024</span>
+                            <h3 class="text-base font-bold text-bright-text mb-1">i-Atend</h3>
+                            <p class="text-xs text-bright-muted leading-relaxed">
+                                Menyusun laporan mingguan, memantau progres proyek, dan mendukung dokumentasi tim.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <a href="https://docs.google.com/spreadsheets/d/1b0wdmO-NcYAALepa1utG3lcFrfp6Gxjp/edit?usp=sharing&ouid=102884056359140750197&rtpof=true&sd=true" target="_blank" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-[11px] rounded-lg hover:opacity-90 transition-opacity shadow-sm">
+                            <i class="fas fa-external-link-alt text-[10px]"></i> Lihat Proyek
+                        </a>
+                    </div>
+                </div>
+                <!-- Proyek 4 -->
+                <div class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="h-44 overflow-hidden bg-slate-200 relative group cursor-pointer" onclick="openLightbox('weekend.png', 'Electrical Web Development Application')">
+                            <img src="weekend.png" alt="Electrical Web Application" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <div class="absolute inset-0 bg-bright-accent/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                                <i class="fas fa-search-plus text-white text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <span class="text-[10px] font-bold text-bright-accent uppercase tracking-wider block mb-1">Jan 2023</span>
+                            <h3 class="text-base font-bold text-bright-text mb-1">Electrical Web Dev</h3>
+                            <p class="text-xs text-bright-muted leading-relaxed">
+                                Mengembangkan website bertema kelistrikan menggunakan HTML, CSS, dan JavaScript secara responsif.
+                            </p>
+                        </div>
+                        <div class="p-5 pt-0">
+                        <a href="https://weekend.fadli.asia" target="_blank" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-gradient-to-r from-bright-primary to-bright-pinky text-white font-bold text-[11px] rounded-lg hover:opacity-90 transition-opacity shadow-sm">
+                            <i class="fas fa-external-link-alt text-[10px]"></i> Lihat Proyek
+                        </a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEAHLIAN & SERTIFIKASI SECTION -->
+    <section id="skills" class="py-16 bg-bright-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Keahlian & Sertifikasi</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+
+        <!-- 3 KOLOM BERDAMPINGAN: HARD SKILLS, SOFT SKILLS, TOOLS -->
+        <div class="grid gap-6 md:grid-cols-3 alignment-start mb-12">
+            
+            <!-- KOLOM 1: HARD SKILLS -->
+            <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm h-full">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-bright-primary mb-6 flex items-center gap-2">
+                    <i class="fas fa-code"></i> Hard Skills
+                </h3>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fab fa-html5 text-orange-500 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">HTML5</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fab fa-css3-alt text-blue-500 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">CSS3</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fab fa-js text-yellow-500 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">JavaScript</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fab fa-wordpress text-blue-600 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">WordPress</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <span class="text-blue-500 font-bold text-xs w-5 text-center">C++</span>
+                        <span class="text-xs font-semibold text-bright-text">C++</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fab fa-android text-purple-500 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Kotlin</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm col-span-2">
+                        <i class="fas fa-book-open text-emerald-500 text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Jupyter Notebook</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm col-span-2">
+                        <i class="fas fa-cubes text-bright-pinky text-sm w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Elementor</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOLOM 2: SOFT SKILLS (PINDAH KE TENGAH) -->
+            <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm h-full">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-bright-pinky mb-6 flex items-center gap-2">
+                    <i class="fas fa-user-friends"></i> Soft Skills
+                </h3>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-comments text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Communication</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-users text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Teamwork</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-clock text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Time Mgmt.</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-lightbulb text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Problem Solving</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-sync-alt text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Adaptability</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-briefcase text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Work Ethic</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-user-tie text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Professional</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 p-2 bg-white rounded-lg border border-slate-200/60 shadow-sm">
+                        <i class="fas fa-crown text-bright-accent text-xs w-5 text-center"></i>
+                        <span class="text-xs font-semibold text-bright-text">Leadership</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOLOM 3: TOOLS & TECH -->
+            <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm h-full">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-bright-accent mb-6 flex items-center gap-2">
+                    <i class="fas fa-tools"></i> Tools & Tech
+                </h3>
+                
+                <div class="space-y-4">
+                    <!-- Tech & Apps -->
+                    <div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wide block mb-2">Tech Apps</span>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-laptop-code text-blue-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">VS Code</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fab fa-android text-emerald-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Android St.</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fab fa-figma text-purple-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Figma</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-palette text-cyan-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Canva</span></div>
+                        </div>
+                    </div>
+
+                    <!-- MS Ecosystem -->
+                    <div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wide block mb-2">Microsoft Suite</span>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-th-large text-orange-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Office</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-file-word text-blue-600 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Word</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-file-excel text-emerald-600 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Excel</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-file-powerpoint text-red-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">PPT</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-envelope text-blue-400 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Outlook</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-cloud text-blue-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">OneDrive</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Google Workspace -->
+                    <div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wide block mb-2">Google Workspace</span>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-file-alt text-emerald-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Sheets</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-poll-h text-purple-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Forms</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fas fa-code text-amber-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Colab</span></div>
+                            <div class="flex items-center gap-2 p-1.5 bg-white rounded-lg border border-slate-200/60 shadow-sm"><i class="fab fa-google-drive text-yellow-500 text-xs w-4 text-center"></i><span class="text-[11px] font-semibold text-bright-text">Drive</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BAGIAN SERTIFIKASI (PINDAH KE BAWAH SENDIRI & MELEBAR) -->
+        <div class="bg-bright-bg p-6 rounded-xl border border-slate-100 shadow-sm custom-sertif-container mt-8">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-sky-500 mb-6 flex items-center gap-2">
+                <i class="fas fa-certificate"></i> Sertifikasi 
+            </h3>
+            
+            <!-- Menggunakan Grid 2 Kolom di Layar Besar Biar Rapi Melebar -->
+            <div class="grid gap-4 sm:grid-cols-2">
+                
+                <!-- Sertif 1 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('mcf.jpg', 'Microsoft Certified: Azure AI Fundamentals')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="mcf.jpg" alt="Sertifikat Azure" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='mcf.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">Microsoft Certified: Azure AI Fundamentals</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2026</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 2 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('elt.jpg', 'English Language Test (ELT)')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="elt.jpg" alt="Sertifikat English" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='elt.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">English Language Test (ELT)</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2025</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 3 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('mos.jpg', 'Microsoft Office Specialist: Excel')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="mos.jpg" alt="Sertifikat MOS" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='mos.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">Microsoft Office Specialist: Excel</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2023</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 4 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('sertifikat bees.jpg', 'Basic English Education Standard')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="sertifikat bees.jpg" alt="Sertifikat BEES" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='sertifikat bees.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">Basic English Education Standardization</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2023</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 5 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('Sertifikat Expo Tech.jpg', 'Expo Tech ITPLN 2025')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="Sertifikat Expo Tech.jpg" alt="Sertifikat Expo" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='Sertifikat Expo Tech.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">Expo Tech ITPLN 2025</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2025</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 6 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('sre itpln.jpg', 'AI Training Generation Girl x Siswa')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="sre itpln.jpg" alt="Sertifikat AI Training" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='sre itpln.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">AI Training Generation Girl x SRE ITPLN</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2025</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 7 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('dqlab.jpg', 'FREECLASS : DATA SCIENCE FUNDAMENTALS')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="dqlab.jpg" alt="FREECLASS : DATA SCIENCE FUNDAMENTALS" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='dqlab.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">FREECLASS : DATA SCIENCE FUNDAMENTALS</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2025</span>
+                    </div>
+                </div>
+
+                <!-- Sertif 8 -->
+                <div class="flex items-center gap-4 p-3 bg-white rounded-xl border border-slate-200/60 shadow-sm cursor-pointer hover:shadow-md hover:border-sky-200 transition-all duration-300 group" 
+                     onclick="openLightbox('bisa ai.png', 'Machine Learning For Beginner')">
+                    <div class="relative overflow-hidden rounded border flex-shrink-0">
+                        <img src="bisa ai.png" alt="Sertifikat BisaAI" class="w-16 h-12 object-cover group-hover:scale-110 transition-transform duration-300" onerror="this.src='dqlab.jpg'">
+                        <div class="absolute inset-0 bg-sky-500/20 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+                            <i class="fas fa-search-plus text-white text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-bright-text leading-tight group-hover:text-sky-600 transition-colors">Machine Learning For Beginner</h4>
+                        <span class="text-[10px] text-bright-muted">Tahun 2026</span>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-16 bg-bright-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-bright-text">Mari Terhubung</h2>
+                <div class="w-12 h-1 bg-gradient-to-r from-bright-primary to-bright-pinky mx-auto mt-2 rounded"></div>
+            </div>
+
+            <!-- Tata Letak Kontak Grid Modern -->
+            <div class="grid gap-4 sm:grid-cols-3 mb-8">
+            
+                <!-- Kartu Alamat -->
+                <div class="flex flex-col items-center text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:border-bright-primary/20 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-blue-500 text-lg mb-4 group-hover:bg-blue-500 group-hover:text-white transition-all duration-300">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Lokasi</h4>
+                    <p class="text-xs font-semibold text-bright-text leading-relaxed">Jl. Poris Gaga, Tangerang, Banten</p>
+                </div>
+
+                <!-- Kartu Email -->
+                <a href="mailto:kailanazarinist@gmail.com" class="flex flex-col items-center text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:border-bright-pinky/20 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-pink-50 flex items-center justify-center text-bright-pinky text-lg mb-4 group-hover:bg-bright-pinky group-hover:text-white transition-all duration-300">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Email</h4>
+                    <p class="text-xs font-semibold text-bright-text break-all">kailanazarinist@gmail.com</p>
+                </a>
+
+                <!-- Kartu WhatsApp -->
+                <a href="https://wa.me/6289514375312" target="_blank" class="flex flex-col items-center text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-500 text-lg mb-4 group-hover:bg-emerald-500 group-hover:text-white transition-all duration-300">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">WhatsApp</h4>
+                    <p class="text-xs font-semibold text-bright-text">+62 895 1437 5312</p>
+                </a>
+
+            </div>
+
+            <!-- Baris Media Sosial (Diletakkan horizontal di bawah secara elegan) -->
+            <div class="flex justify-center gap-4">
+                <a href="https://linkedin.com/in/sitikailanazarini" target="_blank" class="w-10 h-10 rounded-xl bg-gradient-to-tr from-bright-primary to-bright-pinky flex items-center justify-center text-white shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300" title="LinkedIn">
+                    <i class="fab fa-linkedin-in text-sm"></i>
+                </a>
+                <a href="https://github.com/sitikaila" target="_blank" class="w-10 h-10 rounded-xl bg-gradient-to-tr from-bright-primary to-bright-pinky flex items-center justify-center text-white shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300" title="GitHub">
+                    <i class="fab fa-github text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white text-center py-6 border-t border-slate-100 text-xs text-bright-muted">
+        <p>&copy; 2026 Siti Kaila Nazarini.</p>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="fixed inset-0 bg-slate-900/90 z-[100] hidden opacity-0 transition-opacity duration-300 flex flex-col items-center justify-center p-4" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-3xl hover:text-bright-pinky transition-colors" onclick="closeLightbox()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="max-w-4xl max-h-[80vh]" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[75vh] object-contain rounded-lg shadow-2xl border border-white/20">
+            <p id="lightbox-caption" class="text-white text-center mt-4 text-xs font-semibold tracking-wide bg-slate-800/80 backdrop-blur-md px-4 py-2 rounded-full inline-block mx-auto left-0 right-0 w-max"></p>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT FOR LIGHTBOX INTERACTION -->
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+
+        function openLightbox(imgSrc, captionText) {
+            lightboxImg.src = imgSrc;
+            lightboxCaption.textContent = captionText;
+            lightbox.classList.remove('hidden');
+            setTimeout(() => { lightbox.classList.remove('opacity-0'); }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.add('opacity-0');
+            setTimeout(() => { lightbox.classList.add('hidden'); lightboxImg.src = ''; }, 300);
+            document.body.style.overflow = '';
+        }
+    </script>
+</body>
+</html>
